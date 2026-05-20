@@ -1,0 +1,62 @@
+# Build artifacts
+**/[Bb]in/
+**/[Oo]bj/
+**/[Dd]ebug/
+**/[Rr]elease/
+out/
+artifacts/
+
+# IDE settings
+.idea/
+.vs/
+.vscode/
+*.sln.iml
+
+# Rider/ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Test and coverage outputs
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+*.trx
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Publish and local DB files
+publish/
+*.publishsettings
+*.pubxml.user
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Environment secrets
+.env
+.env.*
+secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
